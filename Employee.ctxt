@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Employee
+comment1.params=name\ id\ department\ salary
+comment1.target=Employee(java.lang.String,\ int,\ java.lang.String,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment3.params=name
+comment3.target=void\ setName(java.lang.String)
+comment4.params=
+comment4.target=int\ getId()
+comment5.params=id
+comment5.target=void\ setId(int)
+comment6.params=
+comment6.target=java.lang.String\ getDepartment()
+comment7.params=department
+comment7.target=void\ setDepartment(java.lang.String)
+comment8.params=
+comment8.target=int\ getSalary()
+comment9.params=salary
+comment9.target=void\ setSalary(int)
+numComments=10
